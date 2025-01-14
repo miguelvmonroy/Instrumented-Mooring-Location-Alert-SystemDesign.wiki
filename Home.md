@@ -1,4 +1,6 @@
 
+Liga para instalar Vscode
+https://visualstudio.microsoft.com/es/
 
 liga para instalar python en tu maquina
 
