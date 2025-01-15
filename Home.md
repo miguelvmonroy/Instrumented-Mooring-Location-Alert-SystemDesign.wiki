@@ -29,6 +29,12 @@ Solución:
 - Verifica si el paquete instalado es el correcto:
 `pip show pyserial`
 
+- Si pyserial está correctamente instalado, asegúrate de que no haya un conflicto con otro módulo llamado serial. Para confirmarlo, ejecuta este comando en el intérprete de Python:
+`import serial`
+`print(serial.__file__)`
+
+
+
 Liga para instalar Vscode
 [Vscode](https://visualstudio.microsoft.com/es/)
 
