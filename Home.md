@@ -1,3 +1,29 @@
+Error al tratar de instalar la libreria serial y tendria que ser pyserial
+
+PS C:\Users\Antonio> & C:/Users/Antonio/AppData/Local/Programs/Python/Python312/python.exe h:/file/rak3172_test.py
+Iniciando prueba del RAK3172...
+Traceback (most recent call last):
+  File "h:\file\rak3172_test.py", line 11, in send_at_command      
+    with serial.Serial(PORT, BAUDRATE, timeout=5) as ser:
+         ^^^^^^^^^^^^^
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "h:\file\rak3172_test.py", line 28, in <module>
+    response = send_at_command("AT")
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "h:\file\rak3172_test.py", line 19, in send_at_command
+    except serial.SerialException as e:
+           ^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: module 'serial' has no attribute 'SerialException'
+PS C:\Users\Antonio> pip --version
+pip 24.3.1 from C:\Users\Antonio\AppData\Local\Programs\Python\Python312\Lib\site-packages\pip (python 3.12)
+PS C:\Users\Antonio> 
+
+
+
+
 
 Liga para instalar Vscode
 https://visualstudio.microsoft.com/es/
@@ -5,4 +31,6 @@ https://visualstudio.microsoft.com/es/
 liga para instalar python en tu maquina
 
 https://www.youtube.com/watch?v=9o4gDQvVkLU
+
+
 
