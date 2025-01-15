@@ -22,6 +22,13 @@ PS C:\Users\Antonio> pip --version
 pip 24.3.1 from C:\Users\Antonio\AppData\Local\Programs\Python\Python312\Lib\site-packages\pip (python 3.12)
 PS C:\Users\Antonio> 
 
+Solucion:
+
+- Paquete correcto usado:
+pip install pyserial
+
+- Verifica si el paquete instalado es el correcto:
+
 
 
 
