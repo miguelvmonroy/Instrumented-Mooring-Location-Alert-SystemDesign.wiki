@@ -1,4 +1,5 @@
 Error al tratar de instalar la libreria serial y tendria que ser pyserial
+error en terminal de vscode
 
 PS C:\Users\Antonio> & C:/Users/Antonio/AppData/Local/Programs/Python/Python312/python.exe h:/file/rak3172_test.py
 Iniciando prueba del RAK3172...
