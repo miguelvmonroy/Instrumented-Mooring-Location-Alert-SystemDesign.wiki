@@ -25,7 +25,7 @@ PS C:\Users\Antonio>
 Solucion:
 
 - Paquete correcto usado:
-* pip install pyserial
+** pip install pyserial
 
 - Verifica si el paquete instalado es el correcto:
  * pip show pyserial
