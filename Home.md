@@ -32,8 +32,7 @@ Solución:
 Liga para instalar Vscode
 [Vscode](https://visualstudio.microsoft.com/es/)
 
-liga para instalar python en tu maquina
-
+Liga para instalar python en tu maquina
 [Instalar Python](https://www.youtube.com/watch?v=9o4gDQvVkLU)
 
 
