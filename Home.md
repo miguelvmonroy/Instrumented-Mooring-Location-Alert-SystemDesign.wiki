@@ -1,12 +1,12 @@
 Error al tratar de instalar la libreria serial y tendria que ser pyserial
 error en terminal de vscode
-`PS C:\Users\Antonio> & C:/Users/Antonio/AppData/Local/Programs/Python/Python312/python.exe h:/file/rak3172_test.py
+
+PS C:\Users\Antonio> & C:/Users/Antonio/AppData/Local/Programs/Python/Python312/python.exe h:/file/rak3172_test.py
 Iniciando prueba del RAK3172...
 Traceback (most recent call last):
   File "h:\file\rak3172_test.py", line 11, in send_at_command      
     with serial.Serial(PORT, BAUDRATE, timeout=5) as ser:
          ^^^^^^^^^^^^^
-
 During handling of the above exception, another exception occurred:
 
 Traceback (most recent call last):
@@ -19,19 +19,15 @@ Traceback (most recent call last):
 AttributeError: module 'serial' has no attribute 'SerialException'
 PS C:\Users\Antonio> pip --version
 pip 24.3.1 from C:\Users\Antonio\AppData\Local\Programs\Python\Python312\Lib\site-packages\pip (python 3.12)
-PS C:\Users\Antonio>`
+PS C:\Users\Antonio>
 
-Solucion:
+Solución:
 
 - Paquete correcto usado:
 `pip install pyserial`
 
 - Verifica si el paquete instalado es el correcto:
 `pip show pyserial`
-
-
-
-
 
 Liga para instalar Vscode
 https://visualstudio.microsoft.com/es/
