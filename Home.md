@@ -35,6 +35,8 @@ Solución:
 
 `print(serial.__file__)`
 
+![image](https://github.com/user-attachments/assets/1cc09709-7cef-42ee-b382-fbe58b32ca02)
+
 
 
 Liga para instalar Vscode
