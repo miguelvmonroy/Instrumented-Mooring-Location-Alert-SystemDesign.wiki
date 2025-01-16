@@ -1,0 +1,1 @@
+[Convertidor online](https://magictool.ai/tool/text-to-hex-converter/es/)
