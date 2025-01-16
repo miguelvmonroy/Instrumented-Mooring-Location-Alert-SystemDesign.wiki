@@ -1,3 +1,11 @@
+
+![image](https://github.com/user-attachments/assets/004573ca-2343-4006-a6b2-16ad52a3d54c)
+
+
+https://docs.rakwireless.com/product-categories/wisduo/rak3172-module/datasheet/#firmware
+
+
+
 Haga click para acceder a la liga del software para subir Fimware.
 
 [Software para subir el .Hex o .Bin](https://downloads.rakwireless.com/#LoRa/Tools/RAK_Device_Firmware_Upgrade_tool/)
