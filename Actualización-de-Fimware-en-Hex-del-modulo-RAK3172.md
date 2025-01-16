@@ -5,6 +5,6 @@ Haga click para acceder a la liga del software para subir Fimware.
 ![image](https://github.com/user-attachments/assets/671b9788-d67f-4aab-bd03-8fa3168098c9)
 
 
-
+Se muestra una imagen de la ubicacion y el software para subir por medio de usb and usb-c
 ![image](https://github.com/user-attachments/assets/444a6c0c-ce89-439c-8862-5301736351f3)
 
