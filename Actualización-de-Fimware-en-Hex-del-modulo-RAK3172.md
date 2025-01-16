@@ -1,8 +1,9 @@
+Aqui podemos encontrar la  imagen donde hace referencia al .bin a bajar.
 
+[ubicacion de los archivos .bin y .hex](https://docs.rakwireless.com/product-categories/wisduo/rak3172-module/datasheet/#firmware)
 ![image](https://github.com/user-attachments/assets/004573ca-2343-4006-a6b2-16ad52a3d54c)
 
 
-https://docs.rakwireless.com/product-categories/wisduo/rak3172-module/datasheet/#firmware
 
 
 
