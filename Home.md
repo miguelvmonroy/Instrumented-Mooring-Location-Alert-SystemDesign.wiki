@@ -1,3 +1,8 @@
+
+![image](https://github.com/user-attachments/assets/9d87110c-91c6-411b-bdc2-9bb8a44dcb42)
+
+
+
 Error al tratar de instalar la libreria serial y tendria que ser pyserial
 error en terminal de vscode
 
