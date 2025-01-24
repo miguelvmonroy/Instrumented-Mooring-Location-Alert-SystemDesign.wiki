@@ -1,6 +1,4 @@
-
-![image](https://github.com/user-attachments/assets/9d87110c-91c6-411b-bdc2-9bb8a44dcb42)
-
+![image](https://github.com/user-attachments/assets/0a5b1b95-bdde-4f97-8ecf-cb8c811bac97)
 
 
 Error al tratar de instalar la libreria serial y tendria que ser pyserial
