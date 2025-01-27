@@ -1,7 +1,8 @@
 Se anexa liga 
 
 [codigo para detectar COM](https://github.com/miguelvmonroy/Instrumented-Mooring-Location-Alert-SystemDesign/blob/main/comosaberquepuertoseusa.py)
-esto con la intención de correrlo en el **idle3** y pueda generar un listado como se ve en la imagen.
+esto con la intención de correrlo en el **idle3** y pueda generar un listado de dispositivos conectados y desconectasdos.
+
 
 `pi@Pi3B:~/apps/serial $ python3 changes.py`
 
