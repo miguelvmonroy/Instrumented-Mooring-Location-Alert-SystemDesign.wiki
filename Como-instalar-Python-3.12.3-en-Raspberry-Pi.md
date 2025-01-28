@@ -30,5 +30,6 @@ Instalar las herramientas de compilación
 Ejecútelos para instalar las herramientas de compilación.
 
 `sudo apt update`
+
 `sudo apt install build-essential zlib1g-dev libncurses5-dev libgdbm-dev libnss3-dev libssl-dev libreadline-dev libffi-dev  libsqlite3-dev`
 
