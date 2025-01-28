@@ -33,3 +33,12 @@ Ejecútelos para instalar las herramientas de compilación.
 
 `sudo apt install build-essential zlib1g-dev libncurses5-dev libgdbm-dev libnss3-dev libssl-dev libreadline-dev libffi-dev  libsqlite3-dev`
 
+`Si lo deseas, también puedes instalar git.`
+
+`sudo apt install git`
+
+Configurar, crear y realizar instalación
+
+Untar the .tgz file and change to the Python source directory.
+
+
