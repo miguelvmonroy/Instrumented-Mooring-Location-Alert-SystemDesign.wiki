@@ -39,6 +39,6 @@ Si lo deseas, también puedes instalar git.
 
 Configurar, crear y realizar instalación
 
-Untar the .tgz file and change to the Python source directory.
+Descomprima el archivo .tgz y cámbielo al directorio fuente de Python.
 
 
