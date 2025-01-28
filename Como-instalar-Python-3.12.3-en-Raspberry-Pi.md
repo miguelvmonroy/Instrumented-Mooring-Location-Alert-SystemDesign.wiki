@@ -1,0 +1,26 @@
+Ejecute este comando para descargar el último código fuente de Python.
+
+`wget https://www.python.org/ftp/python/3.12.3/Python-3.12.3.tgz`
+
+Terminal
+
+`$ wget https://www.python.org/ftp/python/3.12.3/Python-3.12.3.tgz`
+
+`--2024-05-21 14:23:57--  https://www.python.org/ftp/python/3.12.3/Python-3.12.3.tgz`
+
+`Resolving www.python.org (www.python.org)... 151.101.40.223, 2a04:4e42:7000::223, 2a04:4e42:3000::223, ...`
+
+`Connecting to www.python.org (www.python.org)|151.101.40.223|:443... connected.`
+
+`HTTP request sent, awaiting response... 200 OK`
+
+`Length: 27159482 (26M) [application/octet-stream]`
+
+`Saving to: ‘Python-3.12.3.tgz’`
+
+`Python-3.12.3.tgz          100%[=====================================>]  25.90M  6.07MB/s    in 4.3s`
+
+`2024-05-21 17:24:02 (6.02 MB/s) - ‘Python-3.12.3.tgz’ saved [27159482/27159482]`
+
+
+
