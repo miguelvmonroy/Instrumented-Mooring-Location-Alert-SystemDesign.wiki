@@ -41,4 +41,5 @@ Configurar, crear y realizar instalación
 
 Descomprima el archivo .tgz y cámbielo al directorio fuente de Python.
 
+`tar -xzvf Python-3.12.3.tgz `
 
