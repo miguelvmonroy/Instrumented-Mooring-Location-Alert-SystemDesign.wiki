@@ -48,4 +48,5 @@ Descomprima el archivo .tgz y cámbielo al directorio fuente de Python.
 
 A continuación, ejecutamos configure y make. El comando configure puede tardar varios minutos según tu Raspberry Pi. En mi Raspberry Pi v3, esto tardó unos 45 minutos.
 
-
+`./configure --enable-optimizations`
+`sudo make altinstall`
