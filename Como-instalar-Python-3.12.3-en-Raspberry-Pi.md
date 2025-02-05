@@ -43,3 +43,5 @@ Descomprima el archivo .tgz y cámbielo al directorio fuente de Python.
 
 `tar -xzvf Python-3.12.3.tgz `
 
+`cd Python-3.12.3/ `
+
