@@ -35,6 +35,7 @@
         "AT+P2P=915000000:7:125:1:8:14"
 
 ``#send_at_command("AT+P2P=915000000,7,125,1,14,8")  ``
+
 ``# Ejemplo Frecuencia 915 MHz, SF=7, BW=125kHz, CRC=ON, TxPower=10 dBm``
 
 ``#Parámetros del comando:``
