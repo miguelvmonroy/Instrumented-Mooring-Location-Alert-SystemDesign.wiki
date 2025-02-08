@@ -35,11 +35,17 @@
 ``# Ejemplo Frecuencia 915 MHz, SF=7, BW=125kHz, CRC=ON, TxPower=10 dBm
 
 ``#Parámetros del comando:
+
 ``# Frecuencia: 915000000 (915 MHz, ajusta según tu región: 868 MHz en Europa, 915 MHz en América).
+
 ``# SF (Spreading Factor): 7 (equilibrio entre alcance y velocidad).
+
 ``# BW (Bandwidth): 125 (ancho de banda en kHz).
+
 ``# CRC: 1 para habilitar el chequeo de errores (recomendado).
+
 ``# Potencia de Transmisión: 14 dBm.
+
 ``# Paquete: 8 bytes como tamaño máximo del paquete.
     
     ]
