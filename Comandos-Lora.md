@@ -21,13 +21,13 @@
     VarPFREQ = send_at_command(ser, "AT+PFREQ=?")  
     print(f"Frecuencia del modo P2P AT+PFREQ: {VarPFREQ}")
 
-   ``# Variable2 = send_at_command(ser, "AT+PRECV=?")  
+   ``# Variable2 = send_at_command(ser, "AT+PRECV=?")``
 
-   ``# print(f"Estado de recepción: {Variable2}")
+   ``# print(f"Estado de recepción: {Variable2}")``
 
-   ``# Variable3 = send_at_command(ser, "AT+P2P=?")  
+   ``# Variable3 = send_at_command(ser, "AT+P2P=?")``  
 
-   ``# print(f"Configuración actual de P2P: {Variable3}")
+   ``# print(f"Configuración actual de P2P: {Variable3}")``
 
 
     configuraciones_p2p = [
