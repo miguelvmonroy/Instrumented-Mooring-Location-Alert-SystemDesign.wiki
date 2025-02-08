@@ -12,6 +12,7 @@
     
 ``#Obtener y mostrar la versión del firmware``
     version = send_at_command(ser, "AT+VER=?")
+
     print(f"Versión del firmware: {version}")
 
 ``#Otras variables para almacenar respuestas de comandos AT``
