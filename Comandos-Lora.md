@@ -11,11 +11,13 @@
         return False
     
 ``#Obtener y mostrar la versión del firmware``
+
     version = send_at_command(ser, "AT+VER=?")
 
     print(f"Versión del firmware: {version}")
 
 ``#Otras variables para almacenar respuestas de comandos AT``
+
     VarPFREQ = send_at_command(ser, "AT+PFREQ=?")  
     print(f"Frecuencia del modo P2P AT+PFREQ: {VarPFREQ}")
 
