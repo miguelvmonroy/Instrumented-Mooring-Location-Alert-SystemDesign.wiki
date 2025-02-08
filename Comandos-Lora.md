@@ -40,7 +40,7 @@
 
 ``# Ejemplo Frecuencia 915 MHz, SF=7, BW=125kHz, CRC=ON, TxPower=10 dBm``
 
-``#Parámetros del comando:``
+``# Parámetros del comando:``
 
 ``# Frecuencia: 915000000 (915 MHz, ajusta según tu región: 868 MHz en Europa, 915 MHz en América).``
 
