@@ -1,9 +1,5 @@
 [https://docs.rakwireless.com/product-categories/software-apis-and-libraries/rui3/at-command-manual/](https://docs.rakwireless.com/product-categories/software-apis-and-libraries/rui3/at-command-manual/)
 
-[Visita Google](https://www.google.com)
-
-
-
 ``#aqui entran algunos comandos para saber la integridad de mi RaKdef configurar_modulo(ser):``
 
 
