@@ -31,22 +31,22 @@
         "AT+P2P=915000000:7:0:1:8:14",
         "AT+P2P=915000000:7:125:1:8:14"
 
-``#send_at_command("AT+P2P=915000000,7,125,1,14,8")  
-``# Ejemplo Frecuencia 915 MHz, SF=7, BW=125kHz, CRC=ON, TxPower=10 dBm
+``#send_at_command("AT+P2P=915000000,7,125,1,14,8")  ``
+``# Ejemplo Frecuencia 915 MHz, SF=7, BW=125kHz, CRC=ON, TxPower=10 dBm``
 
-``#Parámetros del comando:
+``#Parámetros del comando:``
 
-``# Frecuencia: 915000000 (915 MHz, ajusta según tu región: 868 MHz en Europa, 915 MHz en América).
+``# Frecuencia: 915000000 (915 MHz, ajusta según tu región: 868 MHz en Europa, 915 MHz en América).``
 
-``# SF (Spreading Factor): 7 (equilibrio entre alcance y velocidad).
+``# SF (Spreading Factor): 7 (equilibrio entre alcance y velocidad).``
 
-``# BW (Bandwidth): 125 (ancho de banda en kHz).
+``# BW (Bandwidth): 125 (ancho de banda en kHz).``
 
-``# CRC: 1 para habilitar el chequeo de errores (recomendado).
+``# CRC: 1 para habilitar el chequeo de errores (recomendado).``
 
-``# Potencia de Transmisión: 14 dBm.
+``# Potencia de Transmisión: 14 dBm.``
 
-``# Paquete: 8 bytes como tamaño máximo del paquete.
+``# Paquete: 8 bytes como tamaño máximo del paquete.``
     
     ]
 
