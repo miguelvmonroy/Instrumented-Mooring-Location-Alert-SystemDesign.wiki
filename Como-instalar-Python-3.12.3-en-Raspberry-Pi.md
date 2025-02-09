@@ -57,7 +57,9 @@ Si desea que se construya más rápido, puede reemplazarlo con . En ese caso, es
 `./configure`
 `sudo make altinstall`
 
-`Esto instalará Python en . Para probar la versión, ejecute lo siguiente: `/usr/local/bin/python3.12`
+Esto instalará Python en . 
+
+Para probar la versión, ejecute lo siguiente: `/usr/local/bin/python3.12`
 
 
 
