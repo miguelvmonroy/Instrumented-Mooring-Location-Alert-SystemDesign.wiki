@@ -1,9 +1,7 @@
 Ejecute este comando para descargar el último código fuente de Python.
-
-# `wget https://www.python.org/ftp/python/3.12.3/Python-3.12.3.tgz`
+`wget https://www.python.org/ftp/python/3.12.3/Python-3.12.3.tgz`
 
 Terminal
-
 `$ wget https://www.python.org/ftp/python/3.12.3/Python-3.12.3.tgz`
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 `--2024-05-21 14:23:57--  https://www.python.org/ftp/python/3.12.3/Python-3.12.3.tgz`
