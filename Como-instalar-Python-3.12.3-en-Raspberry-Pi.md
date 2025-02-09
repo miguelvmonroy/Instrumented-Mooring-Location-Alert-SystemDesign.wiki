@@ -63,6 +63,9 @@ Para probar la versión, ejecute lo siguiente: `/usr/local/bin/python3.12`
 
 `/usr/local/bin/python3.12 -V`
 
+Obtendrá este resultado:
+
+`Python 3.12.2`
 
 
 
