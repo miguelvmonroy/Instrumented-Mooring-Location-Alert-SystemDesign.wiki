@@ -53,3 +53,12 @@ A continuación, ejecutamos configure y make. El comando configure puede tardar 
 
 Si desea que se construya más rápido, puede reemplazarlo con . En ese caso, estarás haciendo esto
 `../configure --enable-optimizations./configure`
+
+`./configure`
+`sudo make altinstall`
+
+`Esto instalará Python en . Para probar la versión, ejecute lo siguiente: `/usr/local/bin/python3.12`
+
+
+
+
