@@ -51,5 +51,5 @@ A continuación, ejecutamos configure y make. El comando configure puede tardar 
 
 `sudo make altinstall`
 
-Si desea que se construya más rápido, puede reemplazarlo con . En ese caso, estarás haciendo esto`
-../configure --enable-optimizations./configure`
+Si desea que se construya más rápido, puede reemplazarlo con . En ese caso, estarás haciendo esto
+`../configure --enable-optimizations./configure`
